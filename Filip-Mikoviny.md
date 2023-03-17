@@ -1,0 +1,3 @@
+During the first sprint, I managed to complete most of my tasks, in particular implementing classes for labelling recipes, as well as an initial recipe fetcher class.  
+
+However, I am not satisfied with how I handled the Ingredients for recipes, and I think I should work on that part more. I also think my tasks were not specific enough given the current stage of the project, and I wasn't sure if what I did was sufficient or even appropriate for the structure of our project. I think what I did for some tasks will need refining and refactoring as we work on the project. I also didn't include writing tests as one of my tasks, which fortunately wasn't a big problem for week 1 tasks, but I will keep it in mind in the future.
