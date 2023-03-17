@@ -15,3 +15,7 @@ We did two standup meetings, and while the first one was a bit unorganised, the 
 For the 1st sprint, I managed to finish the basic implementations for the uploading recipe page and connected the frontend to the firebase. 
 
 However, there was some time wasted due to the vague overall structure of the app and a halfway change from `Activity` to `Fragment`. I have the following thoughts to avoid these in future. Though the 1st sprint is finished and the app already has a basic structure, I feel we still need a meeting to discuss the overall flow of the app (i.e. take one step back to have a big picture of the app). I should clarify the expected interfaces with the teammates before I start implementing.
+
+## Eylül
+This sprint, I managed to complete all my tasks. However, I should have started writing test code sooner. As I underestimated how much time it would take me to write UI tests, I kept adding more to my code, in the end it took more than what I estimated to complete my work.
+Also, I realized how important it is to set more specific goals. As I did not define my tasks very concretely, sometimes I did not know where to start or when to decide if a task is complete which made it harder for me to have good time estimates.  
