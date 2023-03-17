@@ -19,3 +19,8 @@ However, there was some time wasted due to the vague overall structure of the ap
 ## Eylül
 This sprint, I managed to complete all my tasks. However, I should have started writing test code sooner. As I underestimated how much time it would take me to write UI tests, I kept adding more to my code, in the end it took more than what I estimated to complete my work.
 Also, I realized how important it is to set more specific goals. As I did not define my tasks very concretely, sometimes I did not know where to start or when to decide if a task is complete which made it harder for me to have good time estimates.  
+
+## Filip Mikoviny
+During the first sprint, I managed to complete most of my tasks, in particular implementing classes for labelling recipes, as well as an initial recipe fetcher class.  
+
+However, I am not satisfied with how I handled the Ingredients for recipes, and I think I should work on that part more. I also think my tasks were not specific enough given the current stage of the project, and I wasn't sure if what I did was sufficient or even appropriate for the structure of our project. I think what I did for some tasks will need refining and refactoring as we work on the project. I also didn't include writing tests as one of my tasks, which fortunately wasn't a big problem for week 1 tasks, but I will keep it in mind in the future.
