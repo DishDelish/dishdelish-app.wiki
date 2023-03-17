@@ -1,0 +1,3 @@
+For the 1st sprint, I managed to finish the basic implementations for the uploading recipe page and connected the frontend to the firebase. 
+
+However, there was some time wasted due to the vague overall structure of the app and a halfway change from `Activity` to `Fragment`. I have the following thoughts to avoid these in future. Though the 1st sprint finished and the app already has a basic structure, we still need a meeting to discuss the overall flow of the app (i.e. take one step back to have a big picture of the app). I should clarify the expected interfaces with the teammates before I start implementing.
