@@ -25,4 +25,6 @@ During the first sprint, I managed to complete most of my tasks, in particular i
 
 However, I am not satisfied with how I handled the Ingredients for recipes, and I think I should work on that part more. I also think my tasks were not specific enough given the current stage of the project, and I wasn't sure if what I did was sufficient or even appropriate for the structure of our project. I think what I did for some tasks will need refining and refactoring as we work on the project. I also didn't include writing tests as one of my tasks, which fortunately wasn't a big problem for week 1 tasks, but I will keep it in mind in the future.
 
-##Mirko
+## Mirko
+
+This sprint was a real struggle for me. I did not know at first where to start. I launched myself in creating a UI for a suggestion of recipes, but I realised after implementing most of the feature that the library I was using was deprecated. I then switched to a more pressing matter which was the design of the Database module. I managed to do a simple interface after some time looking at tutorials but I struggled to write any tests. This is where I had some help from my team-mates when we coded some time together. This simple version of the Database module is all I managed to complete and test during this sprint and it will need a lot of refactoring now that we have a class for recipes. Overall I did not have a very productive sprint and spent most of my time reading documentation or following tutorials online.
