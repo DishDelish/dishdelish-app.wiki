@@ -10,3 +10,8 @@ We struggled a bit to work well together in the first week, but the team work ha
 We also struggled with defining user stories for the sprint and splitting them up into tasks, both for the start of this sprint and also for planning the upcoming sprint, so that is definitely something we need to try to improve.
 
 We did two standup meetings, and while the first one was a bit unorganised, the second one was much better and allowed everyone to be aware of what the other members are doing. We also had a meeting to code together, which allowed us to help each other out with design and coding questions. We also met up to merge all the changes in preparation of the demo at the Sprint Review.
+
+## Zhang Chi
+For the 1st sprint, I managed to finish the basic implementations for the uploading recipe page and connected the frontend to the firebase. 
+
+However, there was some time wasted due to the vague overall structure of the app and a halfway change from `Activity` to `Fragment`. I have the following thoughts to avoid these in future. Though the 1st sprint finished and the app already has a basic structure, we still need a meeting to discuss the overall flow of the app (i.e. take one step back to have a big picture of the app). I should clarify the expected interfaces with the teammates before I start implementing.
