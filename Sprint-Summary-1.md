@@ -1,1 +1,12 @@
-Welcome to the dishdelish-app Sprint 1 Summary!
+# Summary for sprint 1
+
+## Elias (Scrum Master)
+I managed to implement most of my tasks, but I underestimated the time needed for debugging some parts, so I didn't manage to finish one task.
+
+However I was able to help with working more together in the second week as Scrum Master, to help some teammates with some coding issues and to help organise merging all the different features together.
+
+## Overall team
+We struggled a bit to work well together in the first week, but the team work has already improved in the second week, though there is still potential to improve.
+We also struggled with defining user stories for the sprint and splitting them up into tasks, both for the start of this sprint and also for planning the upcoming sprint, so that is definitely something we need to try to improve.
+
+We did two standup meetings, and while the first one was a bit unorganised, the second one was much better and allowed everyone to be aware of what the other members are doing. We also had a meeting to code together, which allowed us to help each other out with design and coding questions. We also met up to merge all the changes in preparation of the demo at the Sprint Review.
