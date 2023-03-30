@@ -9,3 +9,7 @@ As opposed to the last sprint, the team started working together and collaborati
 A few members were blocked by another member's tasks but in general this problem was quickly solved. 
 As the tools and libraries we use are still relatively new to us, implementing some features made us realize the refactoring of base classes such as the Recipe class was needed. 
 The team has also improved the quality of the pull request reviews. 
+
+# Elias
+This sprint I heavily underestimated the work needed to get simple push notifications working, as I thought almost everything would be handled by the Firebase library, but instead I had to implement a user database additionally to the one built into Firebase Authentification in order to save the device tokens for each user. Also the tests for the favorites activity took a bit longer than planned since I had some weird firebase errors in the tests that I had to resolve.
+Therefore I wasn't able to finish some of my other tasks, which I will tackle in the next sprint.
