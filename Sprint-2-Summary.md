@@ -27,3 +27,6 @@ The UI improvements involve both cosmetic changes and adding responsiveness. I r
 The integration with FireBase was planned to be changed to use the APIs provided by our database class, but the APIs were not ready yet so it is postponed to the next sprint.
 
 To control the time spent within a reasonable range, I think next time I will move some low-priority tasks to the next sprint when an unexpected blocker appears and takes up a lot of time.
+
+# Eylül
+This sprint, I worked mostly on adding more functionalities to the recipe view skeleton I created last sprint. I was hoping to integrate some of the features in the recipe view with the database but the necessary methods are not available yet so this is postponed to next sprint. Instead I did another task. I had some issues with CI due to some resource and layout files. I fixed it with the help of Zhang Chi but it stil took some time. Overall I managed to finish my tasks this sprint but finding a way to test some UI components was a little time-consuming.
