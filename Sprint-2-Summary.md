@@ -20,7 +20,10 @@ I think I overestimated how much time expanding the recipe fetching would take, 
 In the next sprint, I will need to coordinate with others to implement the autocomplete into our app, as well as make any necessary changes so it's usable.
 
 # Zhang Chi
-This sprint I underestimated the workload and spent a lot more time to complete the tasks. I finished improving the UI for the uploading page, adding a new review pop up to it, and also writing test cases for both fragments. 
+This sprint I underestimated the workload and spent a lot more time to complete the tasks. I finished improving the UI for the uploading page, adding a new review pop up to it, and also writing test cases for both fragments.
+
 The UI improvements involve both cosmetic changes and adding responsiveness. I realised that the uploading page was not responsive when the UI tests cases passed on my local machine but failed on Cirrus CI, very likely it is because the emulator on CI has a different screen size from the one that runs on my local. After realising that, I had to apply changes to the whole page to make it responsive, which took me a lot of time.
+
 The integration with FireBase was planned to be changed to use the APIs provided by our database class, but the APIs were not ready yet so it is postponed to the next sprint.
+
 To control the time spent within a reasonable range, I think next time I will move some low-priority tasks to the next sprint when an unexpected blocker appears and takes up a lot of time.
