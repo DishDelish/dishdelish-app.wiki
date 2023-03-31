@@ -30,3 +30,6 @@ To control the time spent within a reasonable range, I think next time I will mo
 
 # Eylül
 This sprint, I worked mostly on adding more functionalities to the recipe view skeleton I created last sprint. I was hoping to integrate some of the features in the recipe view with the database but the necessary methods are not available yet so I did what I can at the moment and database part is postponed to next sprint. I did another task with the remaining time. There were some issues with CI due to some resource and layout files. I fixed it with the help of Zhang Chi but it stil took some time. Overall, I managed to finish my tasks this sprint but finding a way to test some UI components was a little time-consuming.
+
+# Bilal
+During this sprint I worked on adding filtering menu which allows users to filter recipes according to cuisine types, allergies and diets. I heavily underestimated the time for one of my tasks. I spent much more time than estimated on creating proper layout for the filtering menu. I managed to accomplish my tasks but they were more time consuming than the previous one. The filtering task is not yet completely finished (for e.g. prepartion time is not yet implemented, because the backend logic was not yet implemented). 
