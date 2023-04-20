@@ -9,3 +9,6 @@ No particular issues this sprint. The refactor of the Recipe class required ever
 ## Filip
 This sprint, I didn't split up user stories into smaller tasks enough, which resulted in not being able to finish most of my tasks as I tried to at least get some parts of my tasks done, while not finishing them completely.
 I also underestimated how much time it would take me to get used to working with the UI and writing tests in particular. I did manage to get the API for nutritional values to work, however it is not yet implemented into the app.
+
+## Elias
+This sprint I didn't have much time at all so I managed to do only one task. At least I was able to get started on the location database, and I will have more time in the next sprint to do the normal work amount again.
