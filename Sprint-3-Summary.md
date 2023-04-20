@@ -5,3 +5,7 @@
 ## Mirko's summary
 This sprint I was able to break down my assigned user story to multiple smaller sprint tasks. The planning was therefore a lot more precise than the previous sprints.
 No particular issues this sprint. The refactor of the Recipe class required everyone to participate in it a little and meant modifying most files of the project but this ended up being addressed with no real issues.
+
+## Filip
+This sprint, I didn't split up user stories into smaller tasks enough, which resulted in not being able to finish most of my tasks as I tried to at least get some parts of my tasks done, while not finishing them completely.
+I also underestimated how much time it would take me to get used to working with the UI and writing tests in particular. I did manage to get the API for nutritional values to work, however it is not yet implemented into the app.
