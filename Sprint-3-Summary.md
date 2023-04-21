@@ -2,6 +2,7 @@
 Unlike other sprints, this sprint I didn't do testing at the very end but added test cases gradually which helped me a lot with planning my time. I managed to do most of my planned tasks. While waiting for other modules and code to be merged, instead of working on another planned task I started working on local shopping list storage and continued to get this feature done before the demo.
 
 ## Overall team
+As this sprint began in the middle of the semester, almost everyone had several midterm exams and project deadlines. Therefore right before the holidays, the team was quite busy and exhausted. However we still did our stand up meetings to keep each other up to date about our plans for the sprint. With a bit of work during the holidays, we were able to catch up and get some work done towards the end of the sprint.
 
 ## Mirko's summary
 This sprint I was able to break down my assigned user story to multiple smaller sprint tasks. The planning was therefore a lot more precise than the previous sprints.
