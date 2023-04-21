@@ -17,3 +17,6 @@ This sprint I didn't have much time at all so I managed to do only one task. At 
 
 ## Zhang Chi
 This sprint I finished almost everything for the recipe uploading page, including the UI and the connection with database. In General, this sprint went smoothly for me as almost everything is what I did before so I didn't spend much time learning or searching online. However, when we were doing the merging I spent more time than I expected to resolve conflicts because of the overlapping part that another teammate and I both worked on. In the future, when someone and I work on the same part of code I should communicate more frequently with him/her to minimise possible conflicts.
+
+## Bilal
+This sprint, I finished all my tasks that I had to do. I still have some issue with time estimation but overall the estimation was not very bad. For one of my tasks I needed to wait some codes to get merged into the master, but at the end I could manage to accomplish it.
