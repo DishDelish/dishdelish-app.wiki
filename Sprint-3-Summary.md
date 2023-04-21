@@ -1,4 +1,5 @@
 ## Eylül (Scrum Master)
+Unlike other sprints, this sprint I didn't do testing at the very end but added test cases gradually which helped me a lot with planning my time. I managed to do most of my planned tasks. While waiting for other modules and code to be merged, instead of working on another planned task I started working on local shopping list storage and continued to get this feature done before the demo.
 
 ## Overall team
 
