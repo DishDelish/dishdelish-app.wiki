@@ -14,3 +14,6 @@ I also underestimated how much time it would take me to get used to working with
 
 ## Elias
 This sprint I didn't have much time at all so I managed to do only one task. At least I was able to get started on the location database, and I will have more time in the next sprint to do the normal work amount again.
+
+## Zhang Chi
+This sprint I finished almost everything for the recipe uploading page, including the UI and the connection with database. In General, this sprint went smoothly for me as almost everything is what I did before so I didn't spend much time learning or searching online. However, when we were doing the merging I spent more time than I expected to resolve conflicts because of the overlapping part that another teammate and I both worked on. In the future, when someone and I work on the same part of code I should communicate more frequently with him/her to minimise possible conflicts.
