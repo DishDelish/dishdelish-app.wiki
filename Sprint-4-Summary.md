@@ -15,3 +15,6 @@ This sprint I mostly worked on a profanity filter to censor rude words and langu
 There were a few subtleties that meant debugging the algorithm multiple times (for instance to censor bad words with capital letters or punctuation inside etc).
 I realized one of my sprint tasks this sprint was impossible due to some implementation details: indeed Firebase cannot filter on arrays directly, only array elements. However, cuisine/allergy/diet types were all variable sized arrays so this was not possible. 
 Otherwise, this sprint went rather smoothly.
+
+# Eylül 
+For me this sprint was about completing the features available to a user in the recipe page by finally connecting them to the database. This was not a very smooth process. Before, we were using our local mock recipes so the very first time I tried doing everything from scratch, (uploading a recipe via our app, fetching it from database and displaying it) I have encountered several errors which took some time before I can finally see whether my integrated features work. I had many problems refactoring the RecipeActivity tests so that they work with this new database integrated features, some of them were solved with the help of my teammates but there are still some that I couldnt figure and which I am hoping to complete in the next sprint.
