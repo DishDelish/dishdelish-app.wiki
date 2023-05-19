@@ -21,3 +21,6 @@ As this is the last sprint that I am physically with my teammates, I would like 
 
 This sprint I worked on improving the nearby help fragment, by allowing people to ask for and offer specific amounts of an ingredient. Also I enabled the offline functionality for the firebase database and making sure favorite recipes are always available locally.
 I encountered some problems with the offline functionality for testing, that even with searching online I couldn't find a fix, so I decided to not activate offline functionality in the automatic tests, since it only consists of a few lines of code and can be tested manually. Other than that I didn't run into any big problems.
+
+# Bilal
+This spring I worked on the ingredient checklist of DS. The time estimation was almost correct except the logic implementation which took a bit more than estimated. I encountered some difficulty while testing on CI and then I asked on discord and it was resolved but it was time consuming. Overall I managed to accomplish all my tasks for DS.
