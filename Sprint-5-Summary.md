@@ -23,4 +23,8 @@ This sprint I worked on improving the nearby help fragment, by allowing people t
 I encountered some problems with the offline functionality for testing, that even with searching online I couldn't find a fix, so I decided to not activate offline functionality in the automatic tests, since it only consists of a few lines of code and can be tested manually. Other than that I didn't run into any big problems.
 
 # Bilal
-This spring I worked on the ingredient checklist of DS. The time estimation was almost correct except the logic implementation which took a bit more than estimated. I encountered some difficulty while testing on CI and then I asked on discord and it was resolved but it was time consuming. Overall I managed to accomplish all my tasks for DS.
+This sprint I worked on the ingredient checklist of DS. The time estimation was almost correct except the logic implementation which took a bit more than estimated. I encountered some difficulty while testing on CI and then I asked on discord and it was resolved but it was time consuming. Overall I managed to accomplish all my tasks for DS.
+
+# Eylül
+This sprint I mainly worked on adding the reply functionality to the RecipeActivity and did a bunch of other small tasks with my remaining time. 
+My test coverage was pretty low at the end of last sprint, I had some problems testing the database integrated features. So I also worked to improve this but UI tests and CI problems were strange and time-consuming. At the end I managed to finish my tasks and increase my coverage, there is just one bug with reply display I need to fix in next sprint.
