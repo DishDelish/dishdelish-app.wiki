@@ -1,3 +1,10 @@
+# Filip (Scrum master)
+During this sprint, I worked on the activity that will contain all "Cook Now" features. Initially, I tried to implement it using a "sliding view", so it would be easier to use for the users. However, this introduced problems once I tried to integrate the fragments from my teammates (ingredient checklist and steps of the recipe), so I had to remake the activity to instead have buttons for navigation. Unfortunately, large portion of my time went to testing the initial sliding view activity, but I managed to finish my tasks anyway.
+
+# Overall team
+This sprint the team worked on creating the "Cook Now" feature, as well as finish any remaining features that we're uncomplete. We finished the Cook Now feature, however there can be some UI improvements that should be tackled next sprint. Apart from that, an offline mode has been added for displaying any previously seen recipes, as well as your favorite recipes. The language filter and the possibility to reply to comments have also been added. Overall, I think this sprint went pretty smoothly, however we did encounter some problems with the CI when trying to merge everyones branches.
+
+
 # Mirko's Summary
 
 This sprint I worked on the design of an algorithm to suggest recipes to the user based on their preferences. 
