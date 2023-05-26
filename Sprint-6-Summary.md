@@ -11,3 +11,8 @@ For this short sprint, I mainly worked on UI improvements for the components tha
 # Eylül
 
 This sprint, I mostly worked on redesigning the existing shopping cart and fixing the servings information displayed in the Recipe page. I believe they are more intuitive to use now. Refactoring existing classes with every little change took a reasonable amount of time. Otherwise, as it was a short sprint, it went rather smoothly.
+
+# Elias
+
+This sprint I moved UI for inputting ingredients from NearbyHelp fragment to it's own MyFridge fragment, modified handling of ingredients in the fridge with respect to offered ingredients for help and connected the UI to allow filtering of recipes based on the Fridge content (the logic of the filtering wasn't done by me). I also fixed some issues with getting suggestions when a user has no favorites and with the tests not always using the emulator. I also unified the auth guard check for the functions that need authentication.
+I think I progressed quite well for the short sprint, and the splitting up of the work for the filtering by ingredients logic worked well.
